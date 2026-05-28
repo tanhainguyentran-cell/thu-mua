@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poster Giải Trình Đấu Thầu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #cbd5e1; /* slate-300 for preview background */
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        
+        /* The exact requested dimensions */
+        #poster-container {
+            width: 3508px;
+            height: 2480px;
+            background-color: #f8fafc;
+            transform-origin: top left;
+            position: absolute;
+            top: 0;
+            left: 0;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Scale wrapper to fit any screen size dynamically while maintaining exact pixel proportions */
+        #scale-wrapper {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="scale-wrapper">
+        <div id="poster-container">
+            
+            <!-- HEADER -->
+            <header class="bg-slate-900 text-white flex justify-between items-center" style="height: 420px; padding: 0 120px; border-bottom: 15px solid #dc2626;">
+                <div class="flex flex-col justify-center">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-600 text-white font-bold rounded-full flex items-center justify-center mr-6" style="width: 70px; height: 70px; font-size: 35px;">!</div>
+                        <span class="uppercase tracking-widest text-blue-300 font-bold" style="font-size: 45px;">Báo cáo từ Ban Thẩm định Đấu thầu kính gửi Hội đồng Quản trị</span>
+                    </div>
+                    <h1 class="font-extrabold leading-tight text-white mb-4" style="font-size: 110px;">
+                        CHIẾN LƯỢC LỰA CHỌN NHÀ CUNG CẤP TỐI ƯU
+                    </h1>
+                    <h2 class="font-bold text-gray-300" style="font-size: 55px;">
+                        Giải mã cạm bẫy "Giá Cực Thấp" & Quản trị rủi ro Chuỗi cung ứng
+                    </h2>
+                </div>
+            </header>
+
+            <!-- MAIN CONTENT -->
+            <main class="flex-1 grid grid-cols-3" style="padding: 90px 120px; gap: 90px;">
+                
+                <!-- COLUMN 1: Động cơ chiến lược -->
+                <div class="flex flex-col">
+                    <div class="flex items-center mb-10">
+                        <svg class="w-20 h-20 text-blue-600 mr-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                        <h2 class="font-extrabold text-slate-800 uppercase" style="font-size: 65px; line-height: 1.1;">Bản chất chiến lược các báo giá</h2>
+                    </div>
+
+                    <div class="flex flex-col justify-between flex-1 gap-10">
+                        <!-- Nhóm Giá Cao -->
+                        <div class="bg-white p-10 rounded-[40px] shadow-lg border-l-[15px] border-slate-300">
+                            <h3 class="font-bold text-slate-800 mb-4" style="font-size: 50px;">1. Nhóm Giá Cao</h3>
+                            <p class="text-blue-600 font-bold mb-4 uppercase tracking-wide" style="font-size: 35px;">Chiến lược Khác biệt hóa</p>
+                            <p class="text-slate-600 leading-relaxed" style="font-size: 38px;">Họ bán sự ổn định và hệ sinh thái. Tính đủ biên lợi nhuận để đầu tư công nghệ, cam kết tỷ lệ lỗi cực thấp và dịch vụ hỗ trợ toàn diện dài hạn.</p>
+                        </div>
+
+                        <!-- Nhóm Giá Trung Bình -->
+                        <div class="bg-white p-10 rounded-[40px] shadow-lg border-l-[15px] border-blue-500">
+                            <h3 class="font-bold text-slate-800 mb-4" style="font-size: 50px;">2. Nhóm Giá Trung Bình</h3>
+                            <p class="text-blue-600 font-bold mb-4 uppercase tracking-wide" style="font-size: 35px;">Chiến lược Ổn định cốt lõi</p>
+                            <p class="text-slate-600 leading-relaxed" style="font-size: 38px;">Phù hợp mặt bằng thị trường. Lựa chọn an toàn giúp đảm bảo dòng tiền, duy trì tiến độ giao hàng và giảm thiểu rủi ro vận hành chung.</p>
+                        </div>
+
+                        <!-- Nhóm Giá Cực Thấp -->
+                        <div class="bg-red-50 p-10 rounded-[40px] shadow-xl border-[6px] border-red-500 relative">
+                            <div class="absolute -top-10 -right-10 bg-red-600 text-white font-bold rounded-full flex items-center justify-center" style="width: 100px; height: 100px; font-size: 45px;">!</div>
+                            <h3 class="font-bold text-red-700 mb-4" style="font-size: 50px;">3. Nhóm Giá Dưới Vốn</h3>
+                            <p class="text-red-600 font-bold mb-4 uppercase tracking-wide" style="font-size: 35px;">Cạm Bẫy Chiến Lược</p>
+                            <ul class="text-slate-700 space-y-4" style="font-size: 35px; list-style-type: disc; padding-left: 40px;">
+                                <li><strong class="text-red-700">Định giá hủy diệt:</strong> Chịu lỗ ngắn hạn để thâu tóm hợp đồng. Sẽ tăng giá đột biến khi đã độc quyền.</li>
+                                <li><strong class="text-red-700">Gài bẫy chi phí ẩn:</strong> Bán linh kiện, dịch vụ thay thế độc quyền với giá cắt cổ.</li>
+                                <li><strong class="text-red-700">Che giấu rủi ro:</strong> Đang khủng hoảng dòng tiền, hoặc dùng nguyên liệu kém chuẩn, vi phạm môi trường.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUMN 2: Mô hình TCO & Số liệu -->
+                <div class="flex flex-col">
+                    <div class="flex items-center mb-10">
+                        <svg class="w-20 h-20 text-blue-600 mr-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        <h2 class="font-extrabold text-slate-800 uppercase" style="font-size: 65px; line-height: 1.1;">Mô hình Tổng chi phí sở hữu</h2>
+                    </div>
+
+                    <div class="bg-white rounded-[40px] shadow-lg border border-slate-200 overflow-hidden flex flex-col h-full">
+                        <!-- Bề nổi / Bề chìm SVG (Iceberg Model) -->
+                        <div class="relative w-full" style="height: 500px; background-color: #f0f9ff;">
+                            <svg viewBox="0 0 800 500" class="w-full h-full">
+                                <rect x="0" y="250" width="800" height="250" fill="#0284c7" />
+                                <line x1="0" y1="250" x2="800" y2="250" stroke="#bae6fd" stroke-width="6" stroke-dasharray="20,10"/>
+                                
+                                <text x="400" y="235" text-anchor="middle" font-size="28" font-weight="bold" fill="#0369a1" letter-spacing="2">BỀ NỔI: GIÁ MUA HỢP ĐỒNG</text>
+                                <text x="400" y="470" text-anchor="middle" font-size="35" font-weight="bold" fill="#e0f2fe" letter-spacing="2">BỀ CHÌM: CÁC CHI PHÍ ẨN KHỔNG LỒ</text>
+
+                                <!-- Iceberg Top -->
+                                <polygon points="400,60 300,250 500,250" fill="#bae6fd" stroke="#7dd3fc" stroke-width="4"/>
+                                <!-- Iceberg Bottom -->
+                                <polygon points="300,250 500,250 620,430 180,430" fill="#0c4a6e" />
+                                
+                                <text x="400" y="320" text-anchor="middle" font-size="24" font-weight="bold" fill="#7dd3fc">Phế phẩm & Sửa chữa</text>
+                                <text x="400" y="370" text-anchor="middle" font-size="24" font-weight="bold" fill="#7dd3fc">Đứt gãy nguồn cung</text>
+                                <text x="400" y="420" text-anchor="middle" font-size="24" font-weight="bold" fill="#7dd3fc">Tổn thất thương hiệu</text>
+                            </svg>
+                        </div>
+
+                        <!-- Data Table -->
+                        <div class="p-10 flex-1 flex flex-col justify-center">
+                            <p class="font-bold text-center text-slate-500 mb-8 uppercase" style="font-size: 35px;">Bài toán thực tế (Đơn vị: Tỷ VNĐ)</p>
+                            <p class="text-center text-slate-800 mb-8 font-medium" style="font-size: 38px;">Chi phí sản xuất ước tính chuẩn của thị trường: <strong class="text-blue-700 font-extrabold text-[45px]">8.0</strong></p>
+                            
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b-4 border-slate-300">
+                                        <th class="pb-6 pt-4 font-bold text-slate-800" style="font-size: 40px;">Cấu thành chi phí</th>
+                                        <th class="pb-6 pt-4 font-bold text-center text-blue-600" style="font-size: 40px;">Báo giá<br>Trung bình</th>
+                                        <th class="pb-6 pt-4 font-bold text-center text-red-600" style="font-size: 40px;">Báo giá<br>Dưới vốn</th>
+                                    </tr>
+                                </thead>
+                                <tbody style="font-size: 38px;">
+                                    <tr class="border-b border-slate-200">
+                                        <td class="py-6 font-medium text-slate-700">Giá mua bề mặt</td>
+                                        <td class="py-6 text-center font-bold text-slate-800">10.0</td>
+                                        <td class="py-6 text-center font-bold text-red-600">7.0</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-200 bg-slate-50">
+                                        <td class="py-6 text-slate-600">Phế phẩm & Hỏng máy</td>
+                                        <td class="py-6 text-center">0.2</td>
+                                        <td class="py-6 text-center text-red-500">+ 1.5</td>
+                                    </tr>
+                                    <tr class="border-b border-slate-200">
+                                        <td class="py-6 text-slate-600">Linh kiện thay thế</td>
+                                        <td class="py-6 text-center">0.5</td>
+                                        <td class="py-6 text-center text-red-500">+ 2.0</td>
+                                    </tr>
+                                    <tr class="border-b-4 border-slate-800 bg-slate-50">
+                                        <td class="py-6 text-slate-600">Chậm tiến độ & Đứt gãy</td>
+                                        <td class="py-6 text-center">0.1</td>
+                                        <td class="py-6 text-center text-red-500">+ 2.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-8 font-extrabold text-slate-900 uppercase" style="font-size: 45px;">Tổng chi phí thực</td>
+                                        <td class="py-8 text-center font-extrabold text-blue-700" style="font-size: 55px;">10.8</td>
+                                        <td class="py-8 text-center font-extrabold text-red-700" style="font-size: 55px;">13.0</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <div class="mt-8 bg-blue-50 p-6 rounded-2xl border border-blue-200">
+                                <p class="text-center font-bold text-blue-900 leading-snug" style="font-size: 38px;">
+                                    Tiết kiệm ảo <span class="text-red-600">3.0</span> ban đầu, nhưng doanh nghiệp gánh thiệt hại thêm <span class="text-red-600">2.2</span> chung cuộc!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUMN 3: Khung điểm trọng số -->
+                <div class="flex flex-col">
+                    <div class="flex items-center mb-10">
+                        <svg class="w-20 h-20 text-blue-600 mr-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                        <h2 class="font-extrabold text-slate-800 uppercase" style="font-size: 65px; line-height: 1.1;">Khung Mô Hình<br>Điểm Trọng Số</h2>
+                    </div>
+
+                    <div class="bg-slate-900 p-12 rounded-[40px] shadow-2xl flex-1 flex flex-col justify-center">
+                        <p class="text-gray-300 mb-10 font-medium" style="font-size: 38px;">Đề xuất loại trừ cảm tính và ngăn rủi ro "ham rẻ" bằng hệ thống đánh giá theo tỷ trọng:</p>
+
+                        <!-- Bar 1 -->
+                        <div class="mb-10">
+                            <div class="flex justify-between items-end mb-4">
+                                <span class="font-bold text-white uppercase tracking-wide" style="font-size: 38px;">Chất lượng & Kỹ thuật</span>
+                                <span class="font-extrabold text-blue-400" style="font-size: 55px;">30%</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-8 mb-4"><div class="bg-blue-500 h-8 rounded-full" style="width: 30%"></div></div>
+                            <p class="text-gray-400" style="font-size: 32px;">Trọng số sinh tử. Tránh rủi ro kẹt dây chuyền và tỷ lệ phế phẩm đầu ra.</p>
+                        </div>
+
+                        <!-- Bar 2 -->
+                        <div class="mb-10">
+                            <div class="flex justify-between items-end mb-4">
+                                <span class="font-bold text-white uppercase tracking-wide" style="font-size: 38px;">Tài chính & Quản trị rủi ro</span>
+                                <span class="font-extrabold text-blue-400" style="font-size: 55px;">25%</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-8 mb-4"><div class="bg-blue-400 h-8 rounded-full" style="width: 25%"></div></div>
+                            <p class="text-gray-400" style="font-size: 32px;">Kiểm tra báo cáo kiểm toán, bảo lãnh ngân hàng. Loại bỏ đối tác sắp phá sản.</p>
+                        </div>
+
+                        <!-- Bar 3 -->
+                        <div class="mb-10">
+                            <div class="flex justify-between items-end mb-4">
+                                <span class="font-bold text-white uppercase tracking-wide" style="font-size: 38px;">Giá mua & Tổng chi phí</span>
+                                <span class="font-extrabold text-yellow-400" style="font-size: 55px;">20%</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-8 mb-4"><div class="bg-yellow-400 h-8 rounded-full" style="width: 20%"></div></div>
+                            <p class="text-gray-400" style="font-size: 32px;">Ép tỷ trọng giá xuống để tránh sập bẫy nhà thầu cố tình phá giá.</p>
+                        </div>
+
+                        <!-- Bar 4 -->
+                        <div class="mb-10">
+                            <div class="flex justify-between items-end mb-4">
+                                <span class="font-bold text-white uppercase tracking-wide" style="font-size: 38px;">Giao hàng & Đáp ứng</span>
+                                <span class="font-extrabold text-emerald-400" style="font-size: 55px;">15%</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-8 mb-4"><div class="bg-emerald-400 h-8 rounded-full" style="width: 15%"></div></div>
+                            <p class="text-gray-400" style="font-size: 32px;">Đảm bảo lịch sử đúng hạn và linh hoạt với biến động sản lượng.</p>
+                        </div>
+
+                        <!-- Bar 5 -->
+                        <div>
+                            <div class="flex justify-between items-end mb-4">
+                                <span class="font-bold text-white uppercase tracking-wide" style="font-size: 38px;">Môi trường & Xã hội</span>
+                                <span class="font-extrabold text-emerald-600" style="font-size: 55px;">10%</span>
+                            </div>
+                            <div class="w-full bg-slate-700 rounded-full h-8 mb-4"><div class="bg-emerald-600 h-8 rounded-full" style="width: 10%"></div></div>
+                            <p class="text-gray-400" style="font-size: 32px;">Lá chắn bảo vệ thương hiệu khỏi khủng hoảng truyền thông và rào cản quốc tế.</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- FOOTER / CONCLUSION -->
+            <footer class="bg-slate-200 flex items-center p-12 mt-auto" style="height: 300px; border-top: 2px solid #cbd5e1;">
+                <div class="bg-red-600 text-white p-8 rounded-3xl flex items-center justify-center mr-12 h-full" style="min-width: 400px;">
+                    <span class="font-extrabold uppercase text-center" style="font-size: 55px; line-height: 1.1;">Hành động<br>Kiến nghị</span>
+                </div>
+                <div class="flex flex-col justify-center gap-6">
+                    <p class="text-slate-800 font-medium leading-snug" style="font-size: 45px;">
+                        <span class="font-extrabold text-slate-900 mr-2">1. Phê duyệt</span> áp dụng Khung điểm trọng số làm bộ lọc đánh giá chính thức.
+                    </p>
+                    <p class="text-slate-800 font-medium leading-snug" style="font-size: 45px;">
+                        <span class="font-extrabold text-red-600 mr-2">2. Yêu cầu Giải trình:</span> Tạm đình chỉ xét duyệt hồ sơ giá siêu rẻ. Bắt buộc nhà cung cấp chứng minh cấu trúc chi phí. Nếu không minh bạch, loại bỏ ngay lập tức!
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Script to automatically scale the 3508x2480 poster to fit whatever screen the user is using to preview it -->
+    <script>
+        function resizePoster() {
+            const wrapper = document.getElementById('poster-container');
+            const targetWidth = 3508;
+            const targetHeight = 2480;
+            
+            const windowWidth = window.innerWidth;
+            const windowHeight = window.innerHeight;
+            
+            // Calculate scale to fit within screen padding (95%)
+            const scaleX = (windowWidth * 0.95) / targetWidth;
+            const scaleHeight = (windowHeight * 0.95) / targetHeight;
+            const finalScale = Math.min(scaleX, scaleHeight);
+            
+            // Apply scale and center
+            wrapper.style.transform = `scale(${finalScale})`;
+            
+            // Adjust body positioning to center the scaled absolute element
+            const scaledWidth = targetWidth * finalScale;
+            const scaledHeight = targetHeight * finalScale;
+            
+            wrapper.style.left = `${(windowWidth - scaledWidth) / 2}px`;
+            wrapper.style.top = `${(windowHeight - scaledHeight) / 2}px`;
+        }
+
+        window.addEventListener('resize', resizePoster);
+        // Initial setup
+        resizePoster();
+    </script>
+</body>
+</html>
